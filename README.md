@@ -1,15 +1,11 @@
 # Fenix Lab
 
-Projetos de Marcello Santos — jogos, música e utilidades.
+**Projetos de Marcello Santos**
 
-Site estático publicado com GitHub Pages. O arquivo `index.html` é
-autossuficiente: imagens e documentos oficiais estão incorporados nele.
+Página onde reúno os projetos que venho desenvolvendo como estudante de Ciência da Computação. Hoje ela tem três frentes: **Jogos**, **Música** e **Utilidades** — e novas vertentes entram conforme eu for explorando outras áreas.
 
-## Como atualizar
+A ideia é mostrar não só o resultado, mas também como penso cada produto: simplicidade, experiência de uso e acabamento. Novos projetos entram conforme forem ficando prontos.
 
-1. Gere a nova versão do site.
-2. Substitua o `index.html` deste repositório pelo novo arquivo.
-3. Faça commit na branch principal.
-4. O GitHub Pages publica automaticamente em alguns minutos.
+👉 **https://xxmalele.github.io/fenix-lab/**
 
-Desenvolvido por fenix
+Desenvolvido por Marcello Santos 
